@@ -48,7 +48,18 @@ git log --oneline -3
 - 57d877c feat: add curry recipe
 
 ## Part B: 散らかった料理人
+- 統合前ログ:
 
+5129464 (HEAD -> kitchen/hashinana838) final2
+
+8836e4d oops
+
+47e0f1f fix
+
+4fdef0a aaa
+
+18f3828 feat: add omelet recipe
+- 統合後ログ:
 
 ## Part C: キッチンでコンフリクト
 - コンフリクトブロック:

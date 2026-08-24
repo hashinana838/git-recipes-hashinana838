@@ -2,3 +2,6 @@
 2. Pasta: noodles + sauce
 3. Omelet: egg + rice
 # notes: add onions
+# notes: add carrots
+# notes: add meat
+# notes: simmer well
