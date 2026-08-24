@@ -1,1 +1,60 @@
 # git-recipes-hashinana838
+
+# Git Recipes
+
+## Task2 Part A: 内部構造の探偵
+### A1:出力: 3　Blob オブジェクト, Tree オブジェクト, Commit オブジェクト
+### A2:6c81e27b267551383e3fddb90e4244435677b980
+### A3:100644 blob dc23c006e877d0cb81465e1b415d2b69b8a6c792    README.md
+### A4
+- git log --oneline | tail -1
+
+6c81e27 Initial commit
+
+- git checkout 6c81e27 && cat .git/HEAD
+
+M       README.md
+Note: switching to '6c81e27'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 6c81e27 Initial commit
+6c81e27b267551383e3fddb90e4244435677b980
+
+- git checkout -b rescue && git checkout kitchen/hashinana838 && git branch -d rescue
+
+Switched to a new branch 'rescue'
+M       README.md
+Switched to branch 'kitchen/hashinana838'
+Deleted branch rescue (was 6c81e27).
+
+## Task3: 内部構造の探偵
+git log --oneline -3
+- 18f3828 (HEAD -> kitchen/hashinana838) feat: add omelet recipe
+- 24cf936 feat: add pasta recipe
+- 57d877c feat: add curry recipe
+
+## Part B: 散らかった料理人
+
+
+## Part C: キッチンでコンフリクト
+- コンフリクトブロック:
+- 解決後グラフ:
+
+## Part D: レシピを1つだけもらう
+- dessert ブランチの SHA:
+- kitchen ブランチの SHA:
+- SHAが異なる理由:
